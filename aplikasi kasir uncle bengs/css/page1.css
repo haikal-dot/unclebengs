@@ -1,0 +1,38 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root { --cokelat: #AB4A24; --putih: #fff; }
+
+body {
+  background: var(--cokelat);
+  color: var(--putih);
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;      /* rata tengah ke samping */
+  justify-content: center;  /* rata tengah ke bawah */
+  gap: 24px;
+  text-align: center;
+}
+
+.hero img {
+  width: 700px;
+  max-width: 90%;
+  height: auto;
+}
+
+.kategori {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.btn-order {
+  color: var(--putih);
+  border: 2px solid var(--putih);
+  padding: 12px 32px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+}
